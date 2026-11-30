@@ -55,6 +55,59 @@ nav a:hover {
     color: #d4a44c;
     background: #344656;
 }
+    .onmetal-logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    user-select: none;
+}
+
+.onmetal-pin {
+    width: 44px;
+    height: 54px;
+    flex-shrink: 0;
+}
+
+.onmetal-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1;
+}
+
+.onmetal-title {
+    font-family: 'Montserrat', 'Arial', sans-serif;
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    background: linear-gradient(180deg, #e5e9ef 0%, #9fa8b4 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.onmetal-subtitle {
+    font-family: 'Montserrat', 'Arial', sans-serif;
+    font-size: 9.5px;
+    font-weight: 600;
+    letter-spacing: 2.6px;
+    color: #aeb7c2;
+    margin-top: 4px;
+    text-transform: uppercase;
+}
+
+@media (max-width: 600px) {
+    .onmetal-pin {
+        width: 36px;
+        height: 44px;
+    }
+    .onmetal-title {
+        font-size: 22px;
+    }
+    .onmetal-subtitle {
+        font-size: 8px;
+        letter-spacing: 2px;
+    }
+}
 </style>
 </head>
 
