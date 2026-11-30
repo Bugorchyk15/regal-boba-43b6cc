@@ -296,8 +296,29 @@ footer {
     }
 }
 </style><header>
-    <a href="index.html" class="logo">OnМетал</a>
+   <a href="index.html" class="onmetal-logo" aria-label="OnМетал — Вироби з металу">
+  <svg class="onmetal-pin" viewBox="0 0 100 122" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="metalGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#e5e9ef"/>
+        <stop offset="50%" stop-color="#aeb7c2"/>
+        <stop offset="100%" stop-color="#87919e"/>
+      </linearGradient>
+    </defs>
+    <!-- Зовнішній контур піна -->
+    <path d="M50 4 C24.6 4 4 24.6 4 50 C4 82 50 118 50 118 C50 118 96 82 96 50 C96 24.6 75.4 4 50 4 Z"
+          fill="none" stroke="url(#metalGrad)" stroke-width="6.5" stroke-linejoin="round"/>
+    <!-- Внутрішнє кільце -->
+    <circle cx="50" cy="49" r="32" fill="none" stroke="url(#metalGrad)" stroke-width="5.5"/>
+    <!-- Літера N -->
+    <path d="M37 64 V34 H43.5 L57.5 54 V34 H64 V64 H57.5 L43.5 44 V64 Z" fill="url(#metalGrad)"/>
+  </svg>
 
+  <div class="onmetal-text">
+    <span class="onmetal-title">OnМетал</span>
+    <span class="onmetal-subtitle">ВИРОБИ З МЕТАЛУ</span>
+  </div>
+</a>
     <nav>
         <a href="index.html">Головна</a>
         <a href="#services">Послуги</a>
